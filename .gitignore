@@ -1,0 +1,31 @@
+# Classification
+card_classification/card_images/reference_images_sorted
+!card_classification/card_images/.gitkeep
+
+card_classification/beit/checkpoints
+
+card_classification/qwen_fine-tune/checkpoints/
+
+card_classification/qwen_fine-tune/dataset/*
+!card_classification/qwen_fine-tune/dataset/.gitkeep
+
+# Detection
+card_detection/datasets/dataset_v3_augmented_v6
+!card_detection/datasets/.gitkeep
+
+card_detection/yolov8-obb/train_scripts/pretrained
+
+card_detection/yolov11-obb/train_scripts/pretrained
+
+# Main Pipeline
+#BEiT Checkpoints
+main_pipeline/beit_checkpoints/*
+!main_pipeline/beit_checkpoints/.gitkeep
+
+main_pipeline/FAISS_index/*
+!main_pipeline/FAISS_index/.gitkeep
+
+testing_footage/*
+testing_footage/.gitkeep
+
+main_pipeline/__pycache__

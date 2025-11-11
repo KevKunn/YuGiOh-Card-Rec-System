@@ -1,0 +1,28 @@
+# Card Classification Requirements
+
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+accelerate>=0.27.0
+
+datasets>=2.14.0
+tensorboard>=2.14.0
+pyyaml>=6.0.0
+
+pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+bitsandbytes>=0.43.0
+qwen-vl-utils>=0.0.8
+peft>=0.10.0
+rapidfuzz>=3.0.0
+
+tqdm>=4.66.0
+flash-attn>=2.5.0
+
+faiss-cpu>=1.7.4
+# faiss-cpu can be replaced with faiss-gpu:
+# conda install -c pytorch faiss-gpu
+
+
